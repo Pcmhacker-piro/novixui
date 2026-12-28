@@ -679,7 +679,7 @@
   },
   "dependencies": {
     "motion": "^12.42.2",
-    "lucide-react": "^0.575.0",
+    "lucide-react": "^1.96.0",
     "@radix-ui/react-accordion": "^1.2.12",
     "@radix-ui/react-alert-dialog": "^1.1.15",
     "class-variance-authority": "^0.7.1",
