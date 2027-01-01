@@ -151,7 +151,7 @@ The [contributor playground](playground) lets you try the components, read the c
 
 | Choose a section | What you’ll find |
 | --- | --- |
-| [React](playground/demos) | 19 interactive demos. Open a dialog, pick a date, or try a different button style. |
+| [React](playground/demos) | Interactive demos. Open a dialog, pick a date, or try a different button style. |
 | [Catalog](packages/examples/src/data/catalog) | 918 static HTML previews grouped into 80 entries. Browse different takes on the same design. |
 | [Elements](packages/examples/src/data/elements-all.ts) | 3,632 examples across 11 categories. Some include only a partial code snippet. |
 
